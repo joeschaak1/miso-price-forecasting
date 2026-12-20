@@ -1,0 +1,19 @@
+# Python 3.11+ (developed on 3.12). Direct dependencies; requirements-lock.txt pins the full environment.
+gridstatus==0.37.0
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.10.0
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+cvxpy==1.9.4
+certifi==2026.11.20
+jupyter==1.1.1
+nbconvert==7.18.0
+nbformat==5.11.1
+ipykernel==7.4.0
+pytest==9.2.0
+xlrd==2.0.2  # MISO daily .xls reports (validation only)
+openpyxl==3.1.5
+eccodes==2.50.1
